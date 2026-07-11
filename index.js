@@ -51,7 +51,7 @@ async function babelAsync(text) {
 }
 
 /**
- * @param {import("@types/hexo")} hexo 
+ * @param {import("hexo")} hexo 
  */
 function createFallbackAsync(hexo) {
   /** @type {string[]} */
@@ -80,7 +80,7 @@ function createFallbackAsync(hexo) {
 }
 
 /**
- * @param {import("@types/hexo")} hexo
+ * @param {import("hexo")} hexo
  * @param {string} path
  * @param {() => Promise<string>} getTextAsync
  */
