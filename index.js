@@ -74,7 +74,8 @@ function createFallbackAsync(hexo) {
   script.push(`(${fallback.sidebar})();`);
   script.push(`(${fallback.highlight})();`);
   const awesome = getFontAwesome(theme.vendors?.plugins || "cdnjs");
-  script.push(`(${fallback.css.toString().replace("${css-vars-ponyfill}", getCSSVars(theme.vendors?.plugins || "cdnjs")).replace("${font-awesome-regx}", awesome.regx).replace("${font-awesome}", awesome.src)})();`);
+  script.push(`(${fallback.fontawesome.toString().replace("${font-awesome-regx}", awesome.regx).replace("${font-awesome}", awesome.src)})();`);
+  script.push(`(${fallback.css.toString().replace("${css-vars-ponyfill}", getCSSVars(theme.vendors?.plugins || "cdnjs"))})();`);
   script.push(`(${fallback.refresh})();`);
   return babelAsync(script.join('\n'));
 }
@@ -89,7 +90,7 @@ function renderGenerator(hexo, path, getTextAsync, engine = "js") {
     path: path,
     data: async () => {
       const text = await getTextAsync();
-      return await hexo.render.render({ text: text, engine: engine })
+      return hexo.render.render({ text: text, engine: engine })
     }
   };
 }

@@ -5,14 +5,14 @@
   "dependencies": {
     "@babel/core": "^8.0.0",
     "@babel/preset-env": "^8.0.0",
-    "cssnano": "^8.0.0",
-    "cssnano-preset-advanced": "^8.0.0",
+    "cssnano": "^9.0.0",
     "github-markdown-css": "^5.0.0",
     "hexo-pagination": "^4.0.0",
     "hexo-tag-bilibili-card": "^0.9.0",
     "postcss": "^8.0.0",
-    "postcss-html": "^1.0.0",
-    "postcss-preset-env": "^11.0.0"
+    "postcss-html": "^2.0.0",
+    "postcss-preset-env": "^11.0.0",
+    "postcss-svgo": "^9.0.0"
   },
   "devDependencies": {
     "hexo": "^8.0.0",
